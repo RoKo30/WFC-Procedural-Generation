@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # WFC-Procedural-Generation
 
 # Milestone 1
